@@ -1,0 +1,36 @@
+Package: zuproto
+Title: 'Protocol Buffers' Decoding and Encoding with 'upb'
+Version: 0.1.0
+Authors@R: c(
+    person("Pedro", "Baltazar", , "pedrobtz@gmail.com",
+           role = c("aut", "cre", "cph")),
+    person("Google LLC", role = "cph",
+           comment = "upb and utf8_range, bundled in src/vendor"),
+    person("Yibo", "Cai", role = "cph",
+           comment = "utf8_range, bundled in src/vendor/utf8_range"))
+Description: Decodes and encodes 'Protocol Buffers' messages from
+    descriptor sets rather than generated code. One message becomes a
+    named list; many messages become a data frame built column by
+    column. Uses a bundled copy of the 'upb' runtime
+    (<https://github.com/protocolbuffers/protobuf>), so no system
+    'protobuf' library is required. Schemas are compiled into descriptor
+    sets beforehand, with 'protoc' or 'buf'.
+License: MIT + file LICENSE
+Copyright: See inst/COPYRIGHTS and src/vendor/PROVENANCE.
+URL: https://github.com/pedrobtz/zuproto,
+        https://pedrobtz.github.io/zuproto/
+BugReports: https://github.com/pedrobtz/zuproto/issues
+Depends: R (>= 4.1)
+Suggests: bit64, testthat (>= 3.0.0), withr, zujson
+Config/testthat/edition: 3
+Encoding: UTF-8
+Language: en-GB
+Config/roxygen2/version: 8.1.0
+NeedsCompilation: yes
+Packaged: 2026-11-06 12:18:08 UTC; pbtz
+Author: Pedro Baltazar [aut, cre, cph],
+  Google LLC [cph] (upb and utf8_range, bundled in src/vendor),
+  Yibo Cai [cph] (utf8_range, bundled in src/vendor/utf8_range)
+Maintainer: Pedro Baltazar <pedrobtz@gmail.com>
+Repository: CRAN
+Date/Publication: 2026-11-28 15:20:02 UTC
