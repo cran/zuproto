@@ -1,7 +1,7 @@
-35ad18e77d86f18dd9faea0aaf87755e *DESCRIPTION
+935916bb8b12ff51226129891340c28a *DESCRIPTION
 1bd4701c334f8a962a56e722f7b2efee *LICENSE
 7cefa86b6c42d57098a405b4f22ad91a *NAMESPACE
-b8443f4c0079b96b7acfa186d7df267e *NEWS.md
+6da4367f6b2ef8bb3175fd3c088ad1f9 *NEWS.md
 a5f73ac6fc28fadf3f62808a745316db *R/args.R
 6a9e1cb38499f646d2baf6ad7410f13c *R/conditions.R
 6ad171a8d662b59b31e1283360fc14cb *R/decode.R
@@ -46,7 +46,7 @@ d3e0d8c320205dc2a56c9eb515faf34f *src/zpb_decode.c
 160af5418cd191a99ed8fd1d57425943 *src/zpb_fill.c
 ed97b91e779f2d9bc6d527f909ce82ea *src/zpb_info.c
 e2cc2d941c1c5b22c41c8b2c07a28e75 *src/zpb_pool.c
-d3006a5a248b71aa222f7ea6d0fd8426 *src/zpb_upb.h
+35cf5aa871cb77ec55af5a85f5f4f2f0 *src/zpb_upb.h
 7cce829797bc308d6f0b2fc1c95bd283 *src/zpb_version.h
 cbd16bef70bc2666f38de37d4e529507 *tests/testthat.R
 7bb9a8ee4a001e74b97151b6f3888348 *tests/testthat/_snaps/conditions.md
